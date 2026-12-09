@@ -1,0 +1,14 @@
+# Benchmark results
+pia-speedtest-*.csv
+
+# Temporary files
+*.tmp
+*.log
+
+# Local credentials
+auth.txt
+credentials.txt
+
+# Editor files
+*.swp
+*~
